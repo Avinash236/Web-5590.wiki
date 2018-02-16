@@ -21,7 +21,7 @@
 
 ### 2.Beginning
 
-![](https://github.com/Avinash236/Web-5590/blob/master/Lab%20Assignments/Lab%20Assignment%202/tic%20tac%20toe/TIE.png)
+![](https://github.com/Avinash236/Web-5590/blob/master/Lab%20Assignments/Lab%20Assignment%202/tic%20tac%20toe/beginning.png)
 
 ### 2.O has won
 ![](https://github.com/Avinash236/Web-5590/blob/master/Lab%20Assignments/Lab%20Assignment%202/tic%20tac%20toe/O%20won.png)
