@@ -15,8 +15,8 @@
 ###  1. Searching 2
 ![](https://github.com/Avinash236/Web-5590/blob/master/Lab%20Assignments/Lab%20Assignment%202/MyNewsApp/Search2.png)
 
-
-#  2.Tic-tac-toe
+# PART 2
+# Tic-tac-toe
 
 
 ### 2.Beginning
