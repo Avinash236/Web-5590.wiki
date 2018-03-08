@@ -30,9 +30,6 @@
 ### Home
 ![](https://github.com/Avinash236/Web-5590/blob/master/Lab%20Assignments/Lab%20Assignment%203/D3%20twitter/home.png)
 
-### Home Design
-![](https://github.com/Avinash236/Web-5590/blob/master/Lab%20Assignments/Lab%20Assignment%203/D3%20twitter/home%20design.png)
-
 ### Searching friends list
 ![](https://github.com/Avinash236/Web-5590/blob/master/Lab%20Assignments/Lab%20Assignment%203/D3%20twitter/Searching.png)
 
