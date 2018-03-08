@@ -14,7 +14,7 @@
 ![](https://github.com/Avinash236/Web-5590/blob/master/Lab%20Assignments/Lab%20Assignment%203/youtube%20/further%20results%20down.png)
 
 ### Code 1
-![](https://github.com/Avinash236/Web-5590/blob/master/Lab%20Assignments/Lab%20Assignment%203/youtube%20/code%202.png)
+![](https://github.com/Avinash236/Web-5590/blob/master/Lab%20Assignments/Lab%20Assignment%203/youtube%20/code%201.png)
 
 ### code 2
 ![](https://github.com/Avinash236/Web-5590/blob/master/Lab%20Assignments/Lab%20Assignment%203/youtube%20/code%202.png)
